@@ -1,0 +1,18 @@
+name: Alô Mundo
+
+# Define o evento que dispara o workflow
+on:
+  # Dispara o workflow manualmente através da interface do GitHub
+  workflow_dispatch:
+
+# Define os jobs que serão executados
+jobs:
+  alo:
+    # Especifica o ambiente de execução (neste caso, uma máquina virtual com Ubuntu)
+    runs-on: ubuntu-latest
+
+    # Define as etapas do job
+    steps:
+      # Etapa para exibir uma mensagem no console
+      - name: Exibir mensagem
+        run: echo "Alô Mundo!"
